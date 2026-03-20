@@ -1,0 +1,10 @@
+name: mnist-feedback-loop
+prefect-version: 3.2.10
+build: null
+push: null
+pull: null
+deployments:
+  - name: feedback-analysis-hourly
+    version: "1.0.0"
+    entrypoint: app/pipelines/prefect_flow.py:feedback_monitoring_flow
+    work_pool: null
